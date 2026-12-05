@@ -2,6 +2,8 @@
 
 *Huit se sont tues.*
 
+🔔 **Le site du jeu : https://skizeup.github.io/neuf-cloches/**
+
 Un FPS solo de dark fantasy médiévale, avec une touche de folklore et un rendu à l'ancienne. Fait avec Godot,
 en cours de développement. Ce dépôt ne contient que **les versions jouables** ; le code du jeu est privé.
 
