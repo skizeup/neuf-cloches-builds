@@ -10,13 +10,13 @@ en cours de développement. Ce dépôt ne contient que **les versions jouables**
 ## Télécharger
 
 👉 **[Dernière version](../../releases/latest)** : télécharger `LesNeufCloches-<version>-windows.zip` (rubrique *Assets*),
-le décompresser, lancer `LesNeufCloches.exe`.
+le décompresser, lancer `LesNeufCloches.exe` (garder les fichiers `.dll` à côté).
 
 - **Windows 10 / 11, 64 bits**, carte graphique compatible Vulkan ou DirectX 12.
 - Au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur » (le jeu n'est pas signé) :
   **Informations complémentaires → Exécuter quand même**.
 - Si ça saccade : **Options → Qualité** (Basse, Moyenne, Haute).
-- Le jeu est en français et se joue au **clavier et à la souris** (pas encore de manette).
+- Le jeu est en français et se joue au **clavier et à la souris** ou à la **manette** (Xbox).
 
 ## Touches
 
